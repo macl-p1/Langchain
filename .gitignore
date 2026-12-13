@@ -1,1 +1,7 @@
 .env
+D:/huggingface
+
+
+# Hugging Face model cache
+D:/
+huggingface_cache/
