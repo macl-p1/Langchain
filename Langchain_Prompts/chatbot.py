@@ -3,7 +3,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-model = ChatOpenAI()
+model = ChatOpenAI(model="gpt-5.4-mini")
 
 while True:
     user_input = input("User: ")
