@@ -1,0 +1,4 @@
+Why do we need structured outputs? 
+Structured outputs are essential for communication between different components of a system.
+with_structured_outputs - Typed Dictionary , pydantic , json schema 
+output parsers
