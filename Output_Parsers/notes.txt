@@ -1,0 +1,11 @@
+Output Parsers:
+help convert LLM responses into structured format 
+can be used with both types of models which can give structured Output
+and the oneswhich cannot give that 
+structured outputs - JSON , CSV , Pydantic models 
+
+types:
+string output Parsers
+JSON output Parsers -- doesnt enforce schema
+structured output parser -- helps enforce schema in JSON format , no data validation
+pydantic objects
